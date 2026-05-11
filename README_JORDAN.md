@@ -1,0 +1,2 @@
+# Hola, Mi nombre es Jordan David Aragon
+Soy parendiz SENA estudiando Analisis y Desarollo de Software, tengo 19 años y voy en 3 trimestre, actualmente, soy capaz de programar en Python, HTML, CSS, puedo manejar BOOTSTRAP, y sigo aprendiendo mas
